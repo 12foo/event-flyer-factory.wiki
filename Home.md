@@ -1,6 +1,6 @@
 Since this project mostly needs frontend development right now, here is a quick outline of what your frontend needs to do (ideally in a wizard-style interface):
 
-* Page 1: welcome the user, 'share the bern', tell them that there's all kinds of Bernir stuff going on and that they can help promote it with a flyer! Click to move to next page.
+* Page 1: welcome the user, 'share the bern', tell them that there's all kinds of Bernie stuff going on and that they can help promote it with a flyer! Click to move to next page.
 * Page 2: present an event search interface. Let user select search parameters similar to the campaign page's advanced search. Perform search and move on to page 3.
 * Page 3: display 2 columns. Left is event search results, right is events that the user wants on their flyer. Drag and drop between these columns. Also allow reordering of events using drag and drop. Click next to move on and confirm selection/order of events.
 * Page 4: display available flyer templates and let the user select one (I'm thinking 3-column grid).
