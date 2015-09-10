@@ -44,10 +44,10 @@ To actually build a flyer, POST to build with a JSON body. The body should conta
 * `layout`: Name/ID of the layout you want to use.
 * `events`: an array of event objects you want built into the flyer (copied over from Bernie's event search).
 
-This call will return a json object that contains a `download` key.
+This call may take a second and will return a json object that contains a `download` key after it has completed the PDF.
 
 ### /download/{downloadkey}
 
-Actually downloads the flyer PDF that was previously built (as an attachment, so you can initiate the download using window.location.href but still stay on the same page). The download expires on the server after it's complete, so this call cannot be performed more than once.
+Actually downloads the flyer PDF that was previously built (as an attachment, so you can initiate the download using `window.location.href` but still stay on the same page). The download expires on the server after it's complete, so this call cannot be performed more than once per key.
 
 **Note:** The built flyer is always one page. Extra events that overfill the first page will be dropped.
