@@ -49,3 +49,5 @@ This call will return a json object that contains a `download` key.
 ### /download/{downloadkey}
 
 Actually downloads the flyer PDF that was previously built (as an attachment, so you can initiate the download using window.location.href but still stay on the same page). The download expires on the server after it's complete, so this call cannot be performed more than once.
+
+**Note:** The built flyer is always one page. Extra events that overfill the first page will be dropped.
